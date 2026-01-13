@@ -131,8 +131,8 @@ export default function ContactPage() {
                       </div>
                       <div>
                         <p className="font-semibold text-gray-900">Email</p>
-                        <a href="mailto:contact@sketchstudio.com" className="text-purple-600 hover:text-purple-800 transition-colors">
-                          contact@sketchstudio.com
+                        <a href="mailto:veersketch@gmail.com" className="text-purple-600 hover:text-purple-800 transition-colors">
+                          veersketch@gmail.com
                         </a>
                       </div>
                     </div>
@@ -143,7 +143,7 @@ export default function ContactPage() {
                       </div>
                       <div>
                         <p className="font-semibold text-gray-900">Location</p>
-                        <p className="text-gray-600">San Francisco, CA</p>
+                        <p className="text-gray-600">Ratnagiri, Maharashtra, India</p>
                       </div>
                     </div>
 
@@ -164,7 +164,7 @@ export default function ContactPage() {
                   <h2 className="text-2xl font-bold text-gray-900 mb-6">Follow Me</h2>
                   <div className="grid grid-cols-3 gap-4">
                     <a
-                      href="#"
+                      href="https://www.instagram.com/veersketch/"
                       className="flex flex-col items-center p-4 bg-gray-50 rounded-lg hover:bg-purple-50 transition-colors group"
                     >
                       <span className="text-3xl mb-2 group-hover:scale-110 transition-transform">📷</span>

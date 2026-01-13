@@ -18,20 +18,12 @@ const modalVariants = {
   visible: {
     opacity: 1,
     scale: 1,
-    y: 0,
-    transition: {
-      type: "spring",
-      damping: 25,
-      stiffness: 300
-    }
+    y: 0
   },
   exit: {
     opacity: 0,
     scale: 0.8,
-    y: 50,
-    transition: {
-      duration: 0.2
-    }
+    y: 50
   }
 };
 
@@ -69,6 +61,7 @@ export default function SketchModal() {
             initial="hidden"
             animate="visible"
             exit="exit"
+            transition={{ type: "spring", damping: 25, stiffness: 300 }}
             className="bg-white rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-hidden shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >

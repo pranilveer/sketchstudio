@@ -128,9 +128,9 @@ export const categories = [
 
 // Social media links
 export const socialLinks = [
-  { platform: 'Instagram', url: '#', icon: '📷' },
+  { platform: 'Instagram', url: 'https://www.instagram.com/veersketch/', icon: '📷' },
   { platform: 'LinkedIn', url: '#', icon: '💼' },
-  { platform: 'Email', url: 'mailto:contact@sketchstudio.com', icon: '✉️' }
+  { platform: 'Email', url: 'mailto:veersketch@gmail.com', icon: '✉️' }
 ];
 
 // Navigation links

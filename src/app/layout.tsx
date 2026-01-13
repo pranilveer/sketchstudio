@@ -1,23 +1,29 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { SketchModal } from "@/components";
+import SmoothScrollProvider from "@/components/SmoothScrollProvider";
 
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
 });
 
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  variable: "--font-playfair",
+});
+
 export const metadata: Metadata = {
-  title: "Sketch Studio - Original Art & Sketches",
-  description: "Discover original sketches crafted with passion and precision. Explore portraits, landscapes, and abstract art by professional sketch artist and developer.",
-  keywords: ["sketch art", "original artwork", "portraits", "landscapes", "abstract art", "digital art"],
+  title: "Sketch Studio - Luxury Art Portfolio",
+  description: "Discover exceptional original sketches crafted with meticulous precision. A premium collection of portraits, landscapes, and abstract art by master sketch artist.",
+  keywords: ["luxury sketch art", "premium artwork", "contemporary sketches", "fine art portfolio", "original drawings"],
   authors: [{ name: "Sketch Studio" }],
   creator: "Sketch Studio",
   publisher: "Sketch Studio",
   openGraph: {
-    title: "Sketch Studio - Original Art & Sketches",
-    description: "Discover original sketches crafted with passion and precision. Explore portraits, landscapes, and abstract art.",
+    title: "Sketch Studio - Luxury Art Portfolio",
+    description: "Discover exceptional original sketches crafted with meticulous precision.",
     url: "https://sketchstudio.com",
     siteName: "Sketch Studio",
     images: [
@@ -25,7 +31,7 @@ export const metadata: Metadata = {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Sketch Studio - Original Art Gallery",
+        alt: "Sketch Studio - Luxury Art Gallery",
       },
     ],
     locale: "en_US",
@@ -33,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sketch Studio - Original Art & Sketches",
-    description: "Discover original sketches crafted with passion and precision.",
+    title: "Sketch Studio - Luxury Art Portfolio",
+    description: "Discover exceptional original sketches crafted with meticulous precision.",
     images: ["/og-image.jpg"],
   },
   robots: {
@@ -56,10 +62,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={inter.variable}>
+    <html lang="en" className={`${inter.variable} ${playfair.variable}`} suppressHydrationWarning>
       <body className="font-sans antialiased">
-        {children}
-        <SketchModal />
+        <SmoothScrollProvider>
+          {children}
+          <SketchModal />
+        </SmoothScrollProvider>
       </body>
     </html>
   );
